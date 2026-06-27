@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Premier Schools Exhibition">
+  <rect width="200" height="120" rx="8" fill="#0F2E6E"/>
+  <rect x="10" y="8" width="180" height="20" rx="4" fill="#E8A020"/>
+  <text x="100" y="22" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F2E6E">22nd EDITION</text>
+  <text x="100" y="58" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Premier</text>
+  <text x="100" y="80" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Schools</text>
+  <text x="100" y="102" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Exhibition</text>
+  <polygon points="170,12 184,12 184,26" fill="#E0392B"/>
+  <line x1="172" y1="24" x2="182" y2="14" stroke="#FFFFFF" stroke-width="1.5"/>
+  <polygon points="178,14 182,14 182,18" fill="#FFFFFF"/>
+</svg>
