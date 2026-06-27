@@ -28,3 +28,4 @@ assets/   logo, wreath SVG, placeholder photos
 - Honors `prefers-reduced-motion`: hero marquee and logo strip pause.
 - Form has a visible `<noscript>` fallback with a phone contact.
 - Tested in current Chrome, Firefox, and Safari.
+# Premier-Schools-Exhibition
